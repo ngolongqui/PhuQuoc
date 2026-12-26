@@ -1,0 +1,6 @@
+{
+  "name": "Ngọc Đảo Travel — Tour Du Lịch Phú Quốc",
+  "description": "Khám phá tour du lịch Phú Quốc trọn gói từ TP.HCM, Hà Nội, Đà Nẵng và Cần Thơ. Chi tiết điểm đến nổi tiếng, lịch khởi hành và đặt tour trực tuyến dễ dàng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
