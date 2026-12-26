@@ -1,12 +1,20 @@
 import type { Destination, Tour } from '../types/travel';
+import heroImage from '../assets/images/hero_phu_quoc_sunset_1798261874495.jpg';
+import kissBridgeImage from '../assets/images/dest_kiss_bridge_1798261877298.jpg';
+import honThomImage from '../assets/images/dest_hon_thom_cable_1798261876696.jpg';
+import baiSaoImage from '../assets/images/dest_bai_sao_1798261879319.jpg';
+import grandWorldImage from '../assets/images/dest_grand_world_1798261876365.jpg';
+import anThoiImage from '../assets/images/dest_an_thoi_islands_1798261878929.jpg';
 
-export const HERO_IMAGE = '/src/assets/images/hero_phu_quoc_sunset_1798261874495.jpg';
+// Import ảnh qua Vite để tự tạo URL đúng cho cả AI Studio và GitHub Pages
+// (website được triển khai dưới đường dẫn con /PhuQuoc/).
+export const HERO_IMAGE = heroImage;
 
-const IMG_KISS_BRIDGE = '/src/assets/images/dest_kiss_bridge_1798261877298.jpg';
-const IMG_HON_THOM = '/src/assets/images/dest_hon_thom_cable_1798261876696.jpg';
-const IMG_BAI_SAO = '/src/assets/images/dest_bai_sao_1798261879319.jpg';
-const IMG_GRAND_WORLD = '/src/assets/images/dest_grand_world_1798261876365.jpg';
-const IMG_AN_THOI = '/src/assets/images/dest_an_thoi_islands_1798261878929.jpg';
+const IMG_KISS_BRIDGE = kissBridgeImage;
+const IMG_HON_THOM = honThomImage;
+const IMG_BAI_SAO = baiSaoImage;
+const IMG_GRAND_WORLD = grandWorldImage;
+const IMG_AN_THOI = anThoiImage;
 
 export const DESTINATIONS: Destination[] = [
   {
